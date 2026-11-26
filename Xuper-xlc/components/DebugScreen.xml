@@ -13,7 +13,7 @@
   <script type="text/brightscript" uri="pkg:/components/03fa1.brs" />
   <children>
     <Rectangle width="1920" height="1080" color="0x040814F5" />
-    <Label text="Diagn&#x00F3;stico XuperTV" color="0x56CCF2FF" translation="[260, 114]">
+    <Label text="Diagn&#x00F3;stico Xuper-xlc" color="0x56CCF2FF" translation="[260, 114]">
       <Font role="font" uri="font:BoldSystemFontFile" size="38" />
     </Label>
     <Rectangle width="1400" height="476" translation="[260, 174]" color="0x0C1528FF" />

@@ -15,7 +15,7 @@
       <Rectangle width="900" height="84" translation="[510, 944]" color="0x050914D9" />
       <BusySpinner id="setupSpinner" translation="[544, 962]" />
       <Label id="setupHint"
-        text="Conectando con XuperTV..."
+        text="Conectando con Xuper-xlc..."
         color="0xF8FAFCFF"
         horizAlign="left"
         vertAlign="center"

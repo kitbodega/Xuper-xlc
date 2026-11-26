@@ -73,7 +73,7 @@ namespace XuperTvBridge
 
         private void InitializeUi()
         {
-            this.Text = "XuperTV · Puente PC (HEVC → H.264) · v47 Edición Manguangua";
+            this.Text = "Xuper-xlc · Puente PC (HEVC → H.264) · v47 Edición Manguangua";
             this.Size = new Size(640, 520);
             this.StartPosition = FormStartPosition.CenterScreen;
             this.BackColor = BgDark;
@@ -86,7 +86,7 @@ namespace XuperTvBridge
             header.Controls.Add(new Panel { Dock = DockStyle.Bottom, Height = 2, BackColor = AccentBlue });
             header.Controls.Add(new Label
             {
-                Text = "XuperTV  ·  Puente PC para Películas y Series HEVC",
+                Text = "Xuper-xlc  ·  Puente PC para Películas y Series HEVC",
                 Font = new Font("Segoe UI", 13.5f, FontStyle.Bold),
                 ForeColor = TextLight,
                 Location = new Point(20, 11),
@@ -767,7 +767,7 @@ namespace XuperTvBridge
                 ProcessStartInfo psi = new ProcessStartInfo
                 {
                     FileName = "netsh",
-                    Arguments = string.Format("advfirewall firewall add rule name=\"XuperTV Puente PC {0}\" dir=in action=allow protocol=TCP localport={0}", DefaultPort),
+                    Arguments = string.Format("advfirewall firewall add rule name=\"Xuper-xlc Puente PC {0}\" dir=in action=allow protocol=TCP localport={0}", DefaultPort),
                     Verb = "runas",
                     UseShellExecute = true,
                     WindowStyle = ProcessWindowStyle.Hidden

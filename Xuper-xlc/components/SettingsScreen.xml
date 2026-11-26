@@ -11,7 +11,7 @@
   <children>
     <Rectangle width="1920" height="1080" color="0x050914FF" />
     <Rectangle width="6" height="44" translation="[170,68]" color="0x0EA5E9FF" />
-    <Label text="Ajustes  &#x00B7;  XuperTV" translation="[190,60]" color="0xF8FAFCFF">
+    <Label text="Ajustes  &#x00B7;  Xuper-xlc" translation="[190,60]" color="0xF8FAFCFF">
       <Font role="font" uri="font:BoldSystemFontFile" size="42" />
     </Label>
     <Label text="INFORMACI&#x00D3;N DEL DISPOSITIVO" translation="[190,136]" color="0x56CCF2FF">

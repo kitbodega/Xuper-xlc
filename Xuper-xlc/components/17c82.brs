@@ -951,7 +951,7 @@ sub RenderHeader()
     m.catRow.translation = [40, 160]
     m.gridArea.translation = [40, 250]
     if nav.id = "home"
-        m.eyebrow.text = "XUPERTV  ·  CATÁLOGO"
+        m.eyebrow.text = "XUPER-XLC  ·  CATÁLOGO"
         m.sectionTitle.text = "Recomendados"
         m.sectionTitle.visible = true
         m.titleAccent.visible = true
@@ -1284,7 +1284,7 @@ sub RenderFullLivePanel()
     eyebrow = m.liveCatOverlay.CreateChild("Label")
     eyebrow.translation = [ROW_X, 98] : eyebrow.width = ROW_W : eyebrow.height = 26
     eyebrow.font = ThemeFont(13, true) : eyebrow.color = THEME_ACCENT_LT()
-    eyebrow.text = "XUPERTV  ·  GUÍA RÁPIDA"
+    eyebrow.text = "XUPER-XLC  ·  GUÍA RÁPIDA"
     title = m.liveCatOverlay.CreateChild("Label")
     title.translation = [ROW_X, 126] : title.width = ROW_W : title.height = 44
     title.font = ThemeFont(25, true) : title.color = THEME_TEXT()
@@ -1559,7 +1559,7 @@ sub MakeLiveBrowser()
     livePillLbl.horizAlign = "center"
     livePillLbl.vertAlign = "center"
 
-    catTagTxt = "XUPERTV"
+    catTagTxt = "XUPER-XLC"
     if IsValidStr(SafeStr(it._favCategoryName)) and (m.NAV[m.navIdx].id = "favs" or (m.catIdx >= 0 and m.catIdx < m.categories.Count() and IsFavCat(m.categories[m.catIdx])))
         catTagTxt = UCase(SafeStr(it._favCategoryName))
     else if m.catIdx >= 0 and m.catIdx < m.categories.Count()
@@ -2033,7 +2033,7 @@ sub MakeEmptyState()
     if isFavEmpty
         sub_.text = "En TV en vivo, mueve con la flecha Derecha hacia la estrella de cualquier canal (o al botón Agregar favorito debajo del video) y presiona OK."
     else
-        sub_.text = Tern(nav.id = "history", "Lo que veas en XuperTV aparecerá aquí para retomarlo rápidamente.", "No encontramos contenido en esta categoría. Prueba con otra.")
+        sub_.text = Tern(nav.id = "history", "Lo que veas en Xuper-xlc aparecerá aquí para retomarlo rápidamente.", "No encontramos contenido en esta categoría. Prueba con otra.")
     end if
 end sub
 sub MakeTileGrid(isPoster as Boolean)

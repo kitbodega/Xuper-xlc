@@ -1,9 +1,9 @@
-# XpertvPortRoku
-Port no oficial de XuperTV para Roku. Probado en Roku TV 32" (TCL), Roku Express 4K y Roku 2 (si lo probaste en otro modelo, escríbeme al privado para agregarlo). Uso bajo tu propio riesgo: no me hago responsable por daños a tus sistemas/dispositivos ni por el mal uso o malas prácticas de la app.
+# Xuper-xlc
+Port no oficial de Xuper-xlc para Roku. Fork de [XpertvPortRoku](https://github.com/hgarpersonal-ops/XpertvPortRoku). Probado en Roku TV 32" (TCL), Roku Express 4K y Roku 2 (si lo probaste en otro modelo, escríbeme al privado para agregarlo). Uso bajo tu propio riesgo: no me hago responsable por daños a tus sistemas/dispositivos ni por el mal uso o malas prácticas de la app.
 
-# XuperTV para Roku
+# Xuper-xlc para Roku
 
-Port no oficial de **XuperTV** adaptado y optimizado para dispositivos **Roku** (Roku OS). Este proyecto permite ejecutar la interfaz y funcionalidades de XuperTV directamente en televisores y reproductores Roku mediante instalación manual (Sideloading / Modo Desarrollador).
+Port no oficial de **Xuper-xlc** adaptado y optimizado para dispositivos **Roku** (Roku OS). Este proyecto permite ejecutar la interfaz y funcionalidades de Xuper-xlc directamente en televisores y reproductores Roku mediante instalación manual (Sideloading / Modo Desarrollador).
 
 ## Características principales
 * Interfaz adaptada a la navegación con control remoto Roku.
@@ -40,6 +40,15 @@ Este software se proporciona **"tal cual" (as-is)**, únicamente con fines educa
 Al descargar, instalar o utilizar esta aplicación, aceptas los siguientes términos:
 * **Sin responsabilidad por daños:** El autor y los colaboradores de este proyecto **no se hacen responsables** por cualquier daño directo, indirecto, incidental o consecuente ocasionado a tus dispositivos Roku, televisores, redes o sistemas informáticos derivados de la instalación o el uso de esta aplicación.
 * **Uso indebido y malas prácticas:** El desarrollador no respalda, promueve ni se responsabiliza por el mal uso, malas prácticas o cualquier actividad irregular que los usuarios puedan realizar a través de la aplicación.
-* **Sin afiliación oficial:** Este es un port independiente creado por la comunidad y no está afiliado, asociado, autorizado ni respaldado de ninguna manera por Roku, Inc. ni por los creadores originales de XuperTV.
+* **Sin afiliación oficial:** Este es un port independiente creado por la comunidad y no está afiliado, asociado, autorizado ni respaldado de ninguna manera por Roku, Inc. ni por los creadores originales de Xuper-xlc.
 
 **El uso de este software corre estrictamente bajo tu propio riesgo.**
+
+---
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE).
+
+Basado en el port no oficial [XpertvPortRoku](https://github.com/hgarpersonal-ops/XpertvPortRoku) de **hgarpersonal-ops**, que no incluía licencia; la licencia MIT aplica únicamente a los cambios de este fork. XuperTV y sus marcas pertenecen a sus respectivos autores.
+

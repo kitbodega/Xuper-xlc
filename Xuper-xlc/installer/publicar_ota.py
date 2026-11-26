@@ -1,4 +1,4 @@
-"""Herramienta para empacar XuperTV-v3 (ZIP + EXEs) y leer/editar rsc/4d91.dat para GitHub OTA."""
+"""Herramienta para empacar los paquetes (ZIP + EXEs) y leer/editar rsc/4d91.dat para GitHub OTA."""
 import base64
 import hashlib
 import json

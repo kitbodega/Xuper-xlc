@@ -25,7 +25,7 @@ sub init()
         m.setupScreen.status = ""
     else
         m.setupScreen.busy   = true
-        m.setupScreen.status = "Conectando con XuperTV..."
+        m.setupScreen.status = "Conectando con Xuper-xlc..."
         m.renewing = false
         m.retryDelay = 0
         RegisterAccount()
@@ -117,7 +117,7 @@ sub ShowSetup()
     m.setupScreen.visible = true
     m.setupScreen.busy    = true
     m.setupScreen.SetFocus(true)
-    m.setupScreen.status  = "Conectando con XuperTV..."
+    m.setupScreen.status  = "Conectando con Xuper-xlc..."
     m.renewing = false
     m.retryDelay = 0
     RegisterAccount()
@@ -259,7 +259,7 @@ sub RenewFailed(why as String)
 end sub
 sub OnRetryTick(event as Object)
     if v4a26() then return
-    m.setupScreen.status = "Conectando con XuperTV..."
+    m.setupScreen.status = "Conectando con Xuper-xlc..."
     RegisterAccount()
 end sub
 sub CheckOtaKit(forceRenew as Boolean)

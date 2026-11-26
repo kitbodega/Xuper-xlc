@@ -54,11 +54,11 @@ namespace XuperTvInstaller
         private string customZipPath = null;
         private const string EmbeddedZipResourceName = "XuperTV-v3-fixed.zip";
         private const int EmbeddedBuildVersion = 47;
-        private const string GitHubManifestUrl = "https://raw.githubusercontent.com/hgarpersonal-ops/XpertvPortRoku/main/XuperTV%20Roku%20vmanguangua%20fixed/manifest";
+        private const string GitHubManifestUrl = "https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/Xuper-xlc/manifest";
         private static readonly string[] GitHubZipUrls = new[]
         {
-            "https://raw.githubusercontent.com/hgarpersonal-ops/XpertvPortRoku/main/XuperTV-vManguangua-fixed.zip",
-            "https://raw.githubusercontent.com/hgarpersonal-ops/XpertvPortRoku/main/XuperTV-v3-fixed.zip"
+            "https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/XuperTV-vManguangua-fixed.zip",
+            "https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/XuperTV-v3-fixed.zip"
         };
         private Button btnCheckOta;
         private readonly List<RokuDevice> discovered = new List<RokuDevice>();
@@ -84,7 +84,7 @@ namespace XuperTvInstaller
 
         private void InitializeUi()
         {
-            this.Text = "XuperTV - Compilación v47 Edición Manguangua (by wastrike)";
+            this.Text = "Xuper-xlc - Compilación v47 Edición Manguangua (by wastrike)";
             this.Size = new Size(740, 720);
             this.MinimumSize = new Size(700, 680);
             this.StartPosition = FormStartPosition.CenterScreen;
@@ -101,7 +101,7 @@ namespace XuperTvInstaller
 
             Label lblTitle = new Label
             {
-                Text = "XuperTV  ·  Compilación v47",
+                Text = "Xuper-xlc  ·  Compilación v47",
                 Font = new Font("Segoe UI", 15f, FontStyle.Bold),
                 ForeColor = TextLight,
                 Location = new Point(22, 12),
@@ -258,7 +258,7 @@ namespace XuperTvInstaller
             };
             card3.Controls.Add(btnUseBuiltIn);
 
-            btnInstall = CreateButton("Instalar XuperTV en el Roku", 14, 78, 456, 38, AccentBlue);
+            btnInstall = CreateButton("Instalar Xuper-xlc en el Roku", 14, 78, 456, 38, AccentBlue);
             btnInstall.Font = new Font("Segoe UI", 10.5f, FontStyle.Bold);
             btnInstall.Click += BtnInstall_Click;
             card3.Controls.Add(btnInstall);
@@ -368,7 +368,7 @@ namespace XuperTvInstaller
 
         private string ConfigPath()
         {
-            string dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "XuperTV");
+            string dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Xuper-xlc");
             return Path.Combine(dir, "installer.cfg");
         }
 
@@ -449,7 +449,7 @@ namespace XuperTvInstaller
 
         private void CheckGitHubUpdate(bool manual)
         {
-            if (manual) Log("Buscando actualización en GitHub (XpertvPortRoku)...");
+            if (manual) Log("Buscando actualización en GitHub (Xuper-xlc)...");
             ThreadPool.QueueUserWorkItem(_ =>
             {
                 try
@@ -493,7 +493,7 @@ namespace XuperTvInstaller
                         }
                         if (zipBytes != null)
                         {
-                            string outZip = Path.Combine(Path.GetTempPath(), "XuperTV-GitHub-v" + remoteBuild + ".zip");
+                            string outZip = Path.Combine(Path.GetTempPath(), "Xuper-xlc-GitHub-v" + remoteBuild + ".zip");
                             File.WriteAllBytes(outZip, zipBytes);
                             this.BeginInvoke(new Action(() =>
                             {
@@ -849,9 +849,9 @@ namespace XuperTvInstaller
                         if (success)
                         {
                             Log("✓ " + summary);
-                            lblDeviceStatus.Text = "✓ ¡XuperTV instalada con éxito en " + dev.FriendlyName + "!";
+                            lblDeviceStatus.Text = "✓ ¡Xuper-xlc instalada con éxito en " + dev.FriendlyName + "!";
                             lblDeviceStatus.ForeColor = SuccessGreen;
-                            MessageBox.Show("¡XuperTV se instaló correctamente en tu Roku!\n\n" + summary,
+                            MessageBox.Show("¡Xuper-xlc se instaló correctamente en tu Roku!\n\n" + summary,
                                 "Instalación Exitosa", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         }
                         else
@@ -895,7 +895,7 @@ namespace XuperTvInstaller
                     req.ContentLength = 0;
                     req.Timeout = 3000;
                     using (HttpWebResponse resp = (HttpWebResponse)req.GetResponse()) { }
-                    Log("Comando 'Abrir XuperTV' enviado al televisor.");
+                    Log("Comando 'Abrir Xuper-xlc' enviado al televisor.");
                 }
                 catch (Exception ex)
                 {

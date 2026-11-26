@@ -3,8 +3,8 @@ sub init()
 end sub
 
 sub RunOtaCheck()
-    defaultOtaUrl = "https://raw.githubusercontent.com/hgarpersonal-ops/XpertvPortRoku/main/XuperTV%20Roku%20vmanguangua%20fixed/rsc/4d91.dat"
-    defaultManUrl = "https://raw.githubusercontent.com/hgarpersonal-ops/XpertvPortRoku/main/XuperTV%20Roku%20vmanguangua%20fixed/manifest"
+    defaultOtaUrl = "https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/Xuper-xlc/rsc/4d91.dat"
+    defaultManUrl = "https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/Xuper-xlc/manifest"
 
     curKit = v4a21()
     otaUrl = defaultOtaUrl
