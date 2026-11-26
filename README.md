@@ -26,6 +26,32 @@ Esta versión ha sido probada y verificada con éxito en los siguientes modelos:
 > Si lo prefieres puedes ejecutar el .exe en tu ordenador, pc Laptop, para mejor eficiencia y rapidez, el mismo .exe te dará un paso guiado de como realizar la instalación, automáticamente busca tu equipo en la red y se conecta con la contraseña que tu mismo pusiste.
 De no preferir el .exe o hacerlo desde el móvil puedes solo descargarte el .zip conectandote por el navegador en la IP correspondiente y subiendo el archivo.
 
+## Instalar desde Android (Termux, sin PC)
+
+1. En el Roku: **Ajustes → Sistema → Configuración avanzada del sistema → Modo desarrollador**, actívalo y anota la **IP** y la **contraseña** que aparecen en pantalla (reinicias el Roku una vez).
+2. Instala **Termux** (desde F-Droid, no la de Play Store) y prepara el entorno:
+   ```bash
+   pkg update && pkg install curl unzip
+   termux-setup-storage
+   ```
+3. Descarga `Xuper-xlc-v49.zip` en el teléfono (queda en `Download`).
+4. Ejecuta el script:
+   ```bash
+   curl -O https://raw.githubusercontent.com/kitbodega/Xuper-xlc/main/tools/roku-instalar.sh
+   bash roku-instalar.sh ~/storage/downloads/Xuper-xlc-v49.zip
+   ```
+   Detecta el Roku en tu red, pide la contraseña de desarrollador, instala y abre el canal.
+
+**A mano** (si prefieres una sola línea):
+```bash
+curl --digest -u rokudev:TU_CLAVE \
+  -F "mysubmit=Install" -F "archive=@/sdcard/Download/Xuper-xlc-v49.zip" \
+  http://IP_DEL_ROKU/plugin_install
+curl -X POST http://IP_DEL_ROKU:8060/launch/dev
+```
+
+> El ZIP debe tener `manifest` en la raíz (no la carpeta del canal). El script lo verifica y te avisa.
+> El Puente PC (HEVC → H.264) sigue necesitando un ordenador; el resto del canal funciona solo con el Roku.
 
 ## Nuevas versiones se publicaran acá mientras se solventa lo de actualización vía OTA ##
 
